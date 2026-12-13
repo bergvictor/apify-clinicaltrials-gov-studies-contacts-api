@@ -51,12 +51,14 @@
       "title": "Industry (Pharma / Biotech) Sponsors Only",
       "type": "boolean",
       "description": "Only return trials sponsored by commercial pharmaceutical, biotech, or medical device companies (leadSponsor.class == INDUSTRY).",
+      "prefill": true,
       "default": false
     },
     "requireContactEmail": {
       "title": "Require Direct Contact Email",
       "type": "boolean",
       "description": "Only emit studies that expose at least one direct central or site coordinator email address.",
+      "prefill": true,
       "default": false
     },
     "onlyNew": {
@@ -78,7 +80,7 @@
       "description": "Maximum number of matching studies to return (1 to 1000).",
       "minimum": 1,
       "maximum": 1000,
-      "prefill": 25,
+      "prefill": 15,
       "default": 50
     }
   }
