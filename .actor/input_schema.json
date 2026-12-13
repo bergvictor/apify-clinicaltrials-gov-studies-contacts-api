@@ -1,0 +1,85 @@
+{
+  "title": "ClinicalTrials.gov Studies, Sponsors & PI Contacts API Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "title": "Condition / Disease",
+      "type": "string",
+      "description": "Medical condition or therapeutic area (e.g. 'oncology', 'obesity', 'alzheimer', 'diabetes'). Leave blank to match all conditions.",
+      "editor": "textfield",
+      "prefill": "oncology",
+      "default": ""
+    },
+    "intervention": {
+      "title": "Drug / Intervention (Optional)",
+      "type": "string",
+      "description": "Filter by drug, biologic, device, or therapy name (e.g. 'GLP-1', 'mRNA', 'CAR-T', 'pembrolizumab').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "sponsor": {
+      "title": "Sponsor / Company (Optional)",
+      "type": "string",
+      "description": "Filter by lead sponsor or collaborator name (e.g. 'Pfizer', 'Eli Lilly', 'Moderna', 'Roche').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "location": {
+      "title": "Location / Country (Optional)",
+      "type": "string",
+      "description": "Filter by country, state, or city (e.g. 'United States', 'Norway', 'Boston', 'Germany').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "statuses": {
+      "title": "Recruitment Statuses",
+      "type": "array",
+      "description": "Overall study status filters (RECRUITING, NOT_YET_RECRUITING, ACTIVE_NOT_RECRUITING, ENROLLING_BY_INVITATION, COMPLETED).",
+      "editor": "stringList",
+      "prefill": ["RECRUITING"],
+      "default": ["RECRUITING"]
+    },
+    "phases": {
+      "title": "Trial Phases (Optional)",
+      "type": "array",
+      "description": "Filter to specific trial phases: EARLY_PHASE1, PHASE1, PHASE2, PHASE3, PHASE4. Leave empty for all phases.",
+      "editor": "stringList",
+      "default": []
+    },
+    "industrySponsorsOnly": {
+      "title": "Industry (Pharma / Biotech) Sponsors Only",
+      "type": "boolean",
+      "description": "Only return trials sponsored by commercial pharmaceutical, biotech, or medical device companies (leadSponsor.class == INDUSTRY).",
+      "default": false
+    },
+    "requireContactEmail": {
+      "title": "Require Direct Contact Email",
+      "type": "boolean",
+      "description": "Only emit studies that expose at least one direct central or site coordinator email address.",
+      "default": false
+    },
+    "onlyNew": {
+      "title": "Only Return New Studies (Delta Monitor)",
+      "type": "boolean",
+      "description": "Persist seen NCT IDs in a named Apify Key-Value Store so daily scheduled biotech/CRO monitors only emit and charge for newly posted trials.",
+      "default": false
+    },
+    "stateStoreName": {
+      "title": "State Key-Value Store Name",
+      "type": "string",
+      "description": "Named Apify Key-Value Store used to persist seen NCT IDs when onlyNew is enabled.",
+      "editor": "textfield",
+      "default": "clinicaltrials-seen"
+    },
+    "maxResults": {
+      "title": "Max Studies",
+      "type": "integer",
+      "description": "Maximum number of matching studies to return (1 to 1000).",
+      "minimum": 1,
+      "maximum": 1000,
+      "prefill": 25,
+      "default": 50
+    }
+  }
+}

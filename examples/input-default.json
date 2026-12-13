@@ -1,0 +1,7 @@
+{
+  "condition": "oncology",
+  "statuses": ["RECRUITING"],
+  "industrySponsorsOnly": true,
+  "requireContactEmail": true,
+  "maxResults": 20
+}

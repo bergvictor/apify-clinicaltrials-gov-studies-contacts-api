@@ -1,0 +1,46 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Clinical Trials & Contacts",
+      "transformation": {
+        "fields": [
+          "nctId",
+          "briefTitle",
+          "status",
+          "phases",
+          "sponsor",
+          "sponsorClass",
+          "enrollment",
+          "conditions",
+          "interventions",
+          "contactName",
+          "contactEmail",
+          "contactPhone",
+          "siteCount",
+          "trialUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "nctId": { "label": "NCT ID", "format": "text" },
+          "briefTitle": { "label": "Study Title", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "phases": { "label": "Phase", "format": "array" },
+          "sponsor": { "label": "Lead Sponsor", "format": "text" },
+          "sponsorClass": { "label": "Class", "format": "text" },
+          "enrollment": { "label": "Enrollment", "format": "number" },
+          "conditions": { "label": "Conditions", "format": "array" },
+          "interventions": { "label": "Interventions", "format": "array" },
+          "contactName": { "label": "Contact Name", "format": "text" },
+          "contactEmail": { "label": "Contact Email", "format": "text" },
+          "contactPhone": { "label": "Phone", "format": "text" },
+          "siteCount": { "label": "Sites", "format": "number" },
+          "trialUrl": { "label": "ClinicalTrials.gov", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "clinicaltrials-gov-studies-contacts-api",
+  "title": "ClinicalTrials.gov Studies, Sponsors & PI Contacts API",
+  "description": "Fast zero-proxy ClinicalTrials.gov v2 API scraper: recruiting trials, biotech/pharma sponsors, phases, drugs/interventions, enrollment, hospital sites & direct researcher/coordinator emails and phones with onlyNew monitoring at $4/1k.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
