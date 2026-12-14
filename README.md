@@ -35,7 +35,7 @@ Try a free live browser search (no signup) at **[vimplement-tools.pages.dev/clin
 https://mcp.apify.com/?actors=vimplement/clinicaltrials-gov-studies-contacts-api
 ```
 
-Grab **ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors** in [vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit), or try all 10 free live browser checkers at [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev).
+Grab **[15 Free n8n Workflows](https://github.com/bergvictor/vimplement-mcp-toolkit)** & Claude/Cursor MCP configs for all **[16+ Zero-Proxy Apify APIs](https://apify.com/vimplement)**, or try all **[14 Free Live Browser Tools](https://vimplement-tools.pages.dev)**.
 
 ---
 
@@ -45,3 +45,5 @@ Grab **ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors*
 - **[Kalshi & Polymarket Odds API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)** (`$4/1k`) — Live YES/NO %, spreads & 24h volume
 - **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
 - **[PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown)** (`$4/1k`) — OCR, tables & RAG chunks
+
+> **Need a custom Slack/HubSpot/Clay daily alert pipeline?** Book a $299 flat 48h setup: https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation
