@@ -1,5 +1,8 @@
 # ClinicalTrials.gov Studies, Sponsors & PI Contacts API
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/ER1nfBC8x9Q/maxresdefault.jpg)](https://youtu.be/ER1nfBC8x9Q)
+> **Watch the live walkthrough:** [ClinicalTrials.gov Studies & PI Contacts API ($4/1k | Biotech n8n + MCP Demo)](https://youtu.be/ER1nfBC8x9Q)
+
 Fast, zero-proxy **ClinicalTrials.gov API v2 scraper** for biotech/pharma business development, CROs, patient-recruitment agencies, life-science recruiters, and AI research agents at **`$4 / 1,000` studies**.
 
 Try a free live browser search (no signup) at **[vimplement-tools.pages.dev/clinical-trials-finder/](https://vimplement-tools.pages.dev/clinical-trials-finder/)**, then run bulk cursor-paginated exports & daily delta alerts here.
