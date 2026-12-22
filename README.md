@@ -7,8 +7,8 @@ Fast, zero-proxy **ClinicalTrials.gov API v2 scraper** for biotech/pharma BD, CR
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free ClinicalTrials.gov Studies & Contacts Finder](https://vimplement-tools.pages.dev/clinical-trials-finder/)
-> - **BOFU Comparison & Guide:** [Pharma, Biotech & FDA API Suite (ClinicalTrials + 510(k) + Drug Shortages)](https://vimplement-tools.pages.dev/pharma-biotech-fda-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
-> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Done-For-You 48h Pipeline Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/)
+> - **BOFU Comparison, Guide & MIT MCP:** [Pharma, Biotech & FDA API Suite (ClinicalTrials + 510(k) + Drug Shortages)](https://vimplement-tools.pages.dev/pharma-biotech-fda-api/) · [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/) · [Standalone MIT Biotech & FDA MCP Server](https://github.com/bergvictor/biotech-fda-mcp-server)
+> - **Ecosystem & Setup:** [22 Free Tools](https://vimplement-tools.pages.dev) · [22 MIT n8n Workflows](https://vimplement-tools.pages.dev/n8n-templates/) · [22 Live APIs](https://apify.com/vimplement) · [Async Done-For-You 48h Setup (`$299` flat)](https://vimplement-tools.pages.dev/dfy-setup/?preset=biotech)
 
 ## Why Use This API vs `$500–$2,000+/mo` Citeline, Trialtrove & Cortellis
 
@@ -40,7 +40,8 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 ```
 
 - **n8n Synchronous Endpoint:** `POST https://api.apify.com/v2/acts/vimplement~clinicaltrials-gov-studies-contacts-api/run-sync-get-dataset-items`
-- **Done-For-You 48h Biotech Pipeline (`$299` flat):** [Get daily trial & PI contact alerts wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/) — `$0` retainer.
+- **Standalone MIT Local MCP Server:** [github.com/bergvictor/biotech-fda-mcp-server](https://github.com/bergvictor/biotech-fda-mcp-server) — zero-key open-source `stdio` MCP server (`io.github.bergvictor/biotech-fda-mcp-server`) covering ClinicalTrials.gov v2, OpenFDA 510(k), recalls & drug shortages.
+- **Optional Done-For-You 48h Async Biotech Pipeline (`$299` flat):** [Request an async daily trial & PI contact alert pipeline wired into Slack, HubSpot, Clay, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=biotech) — `$0` retainer, no calls required.
 
 ## What This Actor Extracts
 
@@ -74,8 +75,10 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 - **Official Global MCP Registry (`v1.22.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free MIT n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **Standalone MIT Biotech & FDA MCP Server:** [github.com/bergvictor/biotech-fda-mcp-server](https://github.com/bergvictor/biotech-fda-mcp-server) — open-source zero-key `stdio` MCP server in the Official Global MCP Registry (`io.github.bergvictor/biotech-fda-mcp-server`).
+- **Technical Guide:** [Claude Code MCP Data APIs Guide](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/) — connect ClinicalTrials.gov, OpenFDA, and 20 other zero-proxy APIs straight into Claude Code and Cursor.
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup live checkers including our [ClinicalTrials.gov Studies & Contacts Finder](https://vimplement-tools.pages.dev/clinical-trials-finder/).
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom biotech / Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Pipeline Setup (`$299` flat):** [Request an async biotech / ClinicalTrials Slack, HubSpot, Clay, or n8n setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=biotech) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ---
 
