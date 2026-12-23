@@ -1,9 +1,9 @@
 # ClinicalTrials.gov Studies, Sponsors & PI Contacts API
 
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/ER1nfBC8x9Q/maxresdefault.jpg)](https://youtu.be/ER1nfBC8x9Q)
-> **Watch the live walkthrough:** [ClinicalTrials.gov Studies & PI Contacts API ($4/1k | Biotech n8n + MCP Demo)](https://youtu.be/ER1nfBC8x9Q)
+> **Watch the live walkthrough:** [ClinicalTrials.gov Studies & PI Contacts API ($2.50/1k | Biotech n8n + MCP Demo)](https://youtu.be/ER1nfBC8x9Q)
 
-Fast, zero-proxy **ClinicalTrials.gov API v2 scraper** for biotech/pharma BD, CROs, patient-recruitment agencies, life-science recruiters, and AI research agents — extract recruiting trials, sponsors, phases, hospital sites, and direct researcher/coordinator emails at **`$4 / 1,000` studies** (`$0.004/study`, `$0/mo` minimum).
+Fast, zero-proxy **ClinicalTrials.gov API v2 scraper** for biotech/pharma BD, CROs, patient-recruitment agencies, life-science recruiters, and AI research agents — extract recruiting trials, sponsors, phases, hospital sites, and direct researcher/coordinator emails at **`$2.50 / 1,000` studies** (`$0.0025/study` on Free; down to **`$1.50 / 1,000`** on Gold — up to 40% off, `$0.00005` start, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
 > - **Free Live Browser Checker (zero signup):** [Free ClinicalTrials.gov Studies & Contacts Finder](https://vimplement-tools.pages.dev/clinical-trials-finder/)
@@ -14,7 +14,7 @@ Fast, zero-proxy **ClinicalTrials.gov API v2 scraper** for biotech/pharma BD, CR
 
 | Feature | This Actor (`vimplement`) | Citeline / Trialtrove / Cortellis | DIY ClinicalTrials.gov Scripts |
 | --- | --- | --- | --- |
-| **Pricing** | **`$4 / 1,000` studies** (`$0.004/study`, `$0/mo`) | `$500–$2,000+/mo` annual license | Engineering & hosting time |
+| **Pricing** | **`$2.50 / 1,000` studies** (`$0.0025/study`; Gold **`$1.50/1k`**, `$0.00005` start, `$0/mo`) | `$500–$2,000+/mo` annual license | Engineering & hosting time |
 | **Proxies / API Keys** | **None required** (official v2 JSON API) | Enterprise login / gated API add-on | Cursor `pageToken` & retry logic |
 | **PI & Site Contacts** | **Central + site names, emails, phones & PIs** | Manual portal / export caps | Deep nested JSON flattening |
 | **Pre-Billing Filters** | **Condition, phase, `industrySponsorsOnly`, `requireContactEmail` (free to skip)** | Portal UI saved searches | Pull & discard non-matching studies |
@@ -53,8 +53,17 @@ Add this to Claude Desktop, Claude Code, Cursor, VS Code, or Windsurf (or genera
 
 ## Transparent Pay-Per-Event Pricing
 
-- **Actor start:** `$0.001`
-- **Per extracted study (`study-extracted`):** `$0.004` (`$4` per `1,000` studies — filtered-out and already-seen `onlyNew` studies are free).
+- **Actor start (`apify-actor-start`):** `$0.00005` per run (per GB memory, min 1 event)
+- **Per extracted study (`study-extracted`):** filtered-out and already-seen `onlyNew` studies are free, with automatic Apify tier discounts up to **40% off**
+
+| Apify Plan Tier | Per Study (`study-extracted`) | Per 1,000 Studies | Volume Discount |
+| --- | --- | --- | --- |
+| **FREE** | `$0.0025` | **`$2.50`** | Standard |
+| **BRONZE** | `$0.0021` | **`$2.10`** | 16% off |
+| **SILVER** | `$0.00175` | **`$1.75`** | 30% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0015` | **`$1.50`** | **40% off** |
+
+> **Cost example:** Extracting `1,000` ClinicalTrials.gov v2 studies with biotech sponsors & PI emails costs **`$2.50`** on Free (or **`$1.50`** on Gold) + `$0.00005` start — vs `$500–$2,000+/mo` on Citeline, Trialtrove, or Cortellis.
 
 ## Example Input
 
@@ -83,10 +92,10 @@ Connect this Actor alongside all **22 Live APIs** in seconds:
 ---
 
 ### More Fast Zero-Proxy APIs by Victor (`vimplement` — 22 Live APIs)
-- **[FDA 510(k) Medical Devices & Recalls API](https://apify.com/vimplement/openfda-medical-devices-recalls-api)** (`$4/1k`) — 510(k) clearances & Class I/II/III recalls
-- **[OpenFDA Drug Shortages & NDC Approvals API](https://apify.com/vimplement/openfda-drug-shortages-ndc-approvals-api)** (`$5/1k`) — Live FDA drug shortages & Drugs@FDA approvals
-- **[SEC Form D Startup Funding Leads](https://apify.com/vimplement/sec-form-d-startup-funding-leads-api)** (`$8/1k`) — Private USD funding rounds, CEOs & phones
-- **[SAM.gov US Federal Contracts API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$5/1k`) — Active RFPs & direct `.gov`/`.mil` officer emails
-- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$3/1k`) — Live deliverability & provider check
+- **[FDA 510(k) Medical Devices & Recalls API](https://apify.com/vimplement/openfda-medical-devices-recalls-api)** (`$2.50/1k`) — 510(k) clearances & Class I/II/III recalls
+- **[OpenFDA Drug Shortages & NDC Approvals API](https://apify.com/vimplement/openfda-drug-shortages-ndc-approvals-api)** (`$2.50/1k`) — Live FDA drug shortages & Drugs@FDA approvals
+- **[SEC Form D Startup Funding Leads](https://apify.com/vimplement/sec-form-d-startup-funding-leads-api)** (`$4/1k`) — Private USD funding rounds, CEOs & phones
+- **[SAM.gov US Federal Contracts API](https://apify.com/vimplement/sam-gov-federal-contracts-api)** (`$3/1k`) — Active RFPs & direct `.gov`/`.mil` officer emails
+- **[B2B Email MX/SPF/DMARC Verifier](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier)** (`$1.50/1k`) — Live deliverability & provider check
 - **[PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown)** (`$4/1k`) — OCR, tables & RAG chunks
 - **[Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement)** — Healthcare/FDA, SEC EDGAR, GovCon, jobs, docs, lead gen & AI search
